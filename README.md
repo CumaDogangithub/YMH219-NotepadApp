@@ -129,4 +129,4 @@ Dosyanın biçimi (örnek):
 
 ## Öğrenci
 
-Ad Soyad - Öğrenci No
+Cuma Doğan 250542003
